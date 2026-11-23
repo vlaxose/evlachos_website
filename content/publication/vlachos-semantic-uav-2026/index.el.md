@@ -8,6 +8,10 @@ abstract: "Οι συχνότητες millimeter-wave (mmWave) επιτρέπου
 featured: false
 publication: "*NextGCom 2026 — Ειδική Συνεδρία: Integrated Sensing and AI-Driven Communication in 6G Perceptive Mobile Networks*"
 tags: ["Έρευνα", "UAVs", "6G", "mmWave", "ISAC", "Σχεδιασμός Τροχιάς"]
+url_pdf: "paper.pdf"
+links:
+  - name: Zenodo
+    url: "https://doi.org/10.5281/zenodo.24404973"
 ---
 
 ## Key Contributions

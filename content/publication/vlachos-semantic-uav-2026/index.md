@@ -8,6 +8,10 @@ abstract: "Millimeter-wave (mmWave) frequencies enable high-throughput unmanned 
 featured: false
 publication: "*NextGCom 2026 — Special Session: Integrated Sensing and AI-Driven Communication in 6G Perceptive Mobile Networks*"
 tags: ["Research", "UAVs", "6G", "mmWave", "ISAC", "Path Planning"]
+url_pdf: "paper.pdf"
+links:
+  - name: Zenodo
+    url: "https://doi.org/10.5281/zenodo.24404973"
 ---
 
 ## Key Contributions

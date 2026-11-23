@@ -92,6 +92,22 @@
       </a>
       {{ end }}
 
+      {{/* Slides: bundled file (e.g. url_slides: "slides.pdf") or external URL */}}
+      {{ with $.Params.url_slides }}
+      {{ $s := . | relURL }}
+      {{ with $.Resources.GetMatch . }}{{ $s = .RelPermalink }}{{ end }}
+      <a href="{{ $s }}" target="_blank" rel="noopener" class="pub-action-btn">
+        <i class="fas fa-chalkboard-teacher"></i> Slides
+      </a>
+      {{ end }}
+
+      {{/* Extra links, e.g. links: [{name: Zenodo, url: "https://doi.org/..."}] */}}
+      {{ range $.Params.links }}
+      <a href="{{ .url }}" target="_blank" rel="noopener" class="pub-action-btn">
+        <i class="fas fa-{{ .icon | default "archive" }}"></i> {{ .name }}
+      </a>
+      {{ end }}
+
       {{/* Funding project(s), e.g. projects: ["eusome"] -> content/projects/eusome/ */}}
       {{ range $.Params.projects }}
       {{ $slug := . }}
