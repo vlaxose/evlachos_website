@@ -1,7 +1,7 @@
 ---
 title: "Talks at IEEE ISAC 2026 in Lisbon and the EUSOME Training in Belgrade"
 date: 2026-11-21
-summary: "In November I presented our sensing-aided THz XL-MIMO channel estimation paper at IEEE ISAC 2026 in Lisbon, and gave two lectures at the EUSOME training on advanced air mobility in Belgrade."
+summary: "In November I chaired a session and presented our sensing-aided THz XL-MIMO channel estimation paper at IEEE ISAC 2026 in Lisbon, and gave two lectures at the EUSOME training on advanced air mobility in Belgrade."
 tags: ["conference", "talk", "ISAC", "THz", "UAVs", "EUSOME"]
 categories: ["news"]
 ---
@@ -10,7 +10,7 @@ Two talks in the week of 16 November 2026.
 
 ### Lisbon, 17 November: IEEE ISAC 2026
 
-At the **first IEEE Annual Integrated Sensing and Communication Conference (ISAC 2026)** I presented our paper in the session on channel estimation and synchronization:
+At the **first IEEE Annual Integrated Sensing and Communication Conference (ISAC 2026)** I chaired the session on **Channel Estimation and Synchronization** (five papers) and presented our own paper in it:
 
 **[Sensing-Aided ADMM for XL-MIMO Channel Estimation at the THz Frequency Band](/publication/vlachos-sensing-thz-xlmimo-2026/)**
 *Evangelos Vlachos and George C. Alexandropoulos*
